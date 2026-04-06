@@ -1,0 +1,37 @@
+export const CATEGORIES = [
+  "Housing", "Food", "Transport", "Entertainment", "Health",
+  "Shopping", "Utilities", "Salary", "Freelance", "Investment", "Other"
+];
+
+export const initialTransactions = [
+  { id: "t1",  date: "2024-06-01", description: "Monthly Salary",        amount: 85000, type: "income",  category: "Salary" },
+  { id: "t2",  date: "2024-06-02", description: "Rent Payment",          amount: 25000, type: "expense", category: "Housing" },
+  { id: "t3",  date: "2024-06-03", description: "Swiggy Order",          amount: 620,   type: "expense", category: "Food" },
+  { id: "t4",  date: "2024-06-04", description: "Metro Card Recharge",   amount: 500,   type: "expense", category: "Transport" },
+  { id: "t5",  date: "2024-06-05", description: "Netflix Subscription",  amount: 649,   type: "expense", category: "Entertainment" },
+  { id: "t6",  date: "2024-06-06", description: "Freelance Project",     amount: 15000, type: "income",  category: "Freelance" },
+  { id: "t7",  date: "2024-06-07", description: "Apollo Pharmacy",       amount: 1200,  type: "expense", category: "Health" },
+  { id: "t8",  date: "2024-06-08", description: "Amazon Shopping",       amount: 3450,  type: "expense", category: "Shopping" },
+  { id: "t9",  date: "2024-06-09", description: "Electricity Bill",      amount: 1800,  type: "expense", category: "Utilities" },
+  { id: "t10", date: "2024-06-10", description: "Zepto Groceries",       amount: 1100,  type: "expense", category: "Food" },
+  { id: "t11", date: "2024-06-11", description: "Dividend Income",       amount: 4200,  type: "income",  category: "Investment" },
+  { id: "t12", date: "2024-06-12", description: "Ola Cab",               amount: 350,   type: "expense", category: "Transport" },
+  { id: "t13", date: "2024-06-13", description: "Movie Tickets",         amount: 800,   type: "expense", category: "Entertainment" },
+  { id: "t14", date: "2024-06-15", description: "Gym Membership",        amount: 2000,  type: "expense", category: "Health" },
+  { id: "t15", date: "2024-06-16", description: "Zomato Order",          amount: 480,   type: "expense", category: "Food" },
+  { id: "t16", date: "2024-06-17", description: "Water Bill",            amount: 300,   type: "expense", category: "Utilities" },
+  { id: "t17", date: "2024-06-18", description: "Side Project Income",   amount: 8000,  type: "income",  category: "Freelance" },
+  { id: "t18", date: "2024-06-20", description: "Myntra Purchase",       amount: 2100,  type: "expense", category: "Shopping" },
+  { id: "t19", date: "2024-06-21", description: "Rapido Bike",           amount: 120,   type: "expense", category: "Transport" },
+  { id: "t20", date: "2024-06-22", description: "Internet Bill",         amount: 999,   type: "expense", category: "Utilities" },
+  { id: "t21", date: "2024-05-01", description: "Monthly Salary",        amount: 85000, type: "income",  category: "Salary" },
+  { id: "t22", date: "2024-05-02", description: "Rent Payment",          amount: 25000, type: "expense", category: "Housing" },
+  { id: "t23", date: "2024-05-05", description: "Freelance Work",        amount: 12000, type: "income",  category: "Freelance" },
+  { id: "t24", date: "2024-05-08", description: "Grocery Store",         amount: 2300,  type: "expense", category: "Food" },
+  { id: "t25", date: "2024-05-12", description: "Doctor Visit",          amount: 900,   type: "expense", category: "Health" },
+  { id: "t26", date: "2024-05-15", description: "Book Purchase",         amount: 450,   type: "expense", category: "Shopping" },
+  { id: "t27", date: "2024-05-18", description: "Gas Bill",              amount: 750,   type: "expense", category: "Utilities" },
+  { id: "t28", date: "2024-05-20", description: "Concert Tickets",       amount: 1500,  type: "expense", category: "Entertainment" },
+  { id: "t29", date: "2024-05-22", description: "Cab Rides",             amount: 640,   type: "expense", category: "Transport" },
+  { id: "t30", date: "2024-05-25", description: "Investment Return",     amount: 3100,  type: "income",  category: "Investment" },
+];
